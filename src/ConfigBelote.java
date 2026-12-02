@@ -10,6 +10,7 @@ public class ConfigBelote
 	public static void main(String[] args)
 	{
 		HashMap config = new HashMap();
+		System.out.println("update to avoid Dependabot off");
 		
 		config.put("ip", "localhost");
 		config.put("port", 4242);
